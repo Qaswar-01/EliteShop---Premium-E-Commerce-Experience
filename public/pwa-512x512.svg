@@ -1,0 +1,25 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="256" cy="256" r="256" fill="url(#gradient)" />
+  
+  <!-- Shopping Bag Icon -->
+  <path d="M160 192V160C160 124.654 188.654 96 224 96H288C323.346 96 352 124.654 352 160V192" stroke="white" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 192H384L368 384H144L128 192Z" stroke="white" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Elite Star -->
+  <path d="M256 128L281.6 185.6H345.6L296.8 220.8L322.4 278.4L256 243.2L189.6 278.4L215.2 220.8L166.4 185.6H230.4L256 128Z" fill="white" opacity="0.95"/>
+  
+  <!-- Additional Design Elements -->
+  <circle cx="256" cy="256" r="200" stroke="white" stroke-width="4" opacity="0.2" fill="none"/>
+  <circle cx="256" cy="256" r="160" stroke="white" stroke-width="2" opacity="0.15" fill="none"/>
+  
+  <!-- Gradient Definition -->
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="25%" style="stop-color:#7c3aed;stop-opacity:1" />
+      <stop offset="75%" style="stop-color:#8b5cf6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a855f7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>

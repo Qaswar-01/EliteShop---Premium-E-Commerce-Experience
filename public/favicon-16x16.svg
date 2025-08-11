@@ -1,0 +1,19 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="8" cy="8" r="8" fill="url(#gradient)" />
+  
+  <!-- Shopping Bag Icon (Simplified for small size) -->
+  <path d="M5 6V5C5 3.89543 5.89543 3 7 3H9C10.1046 3 11 3.89543 11 5V6" stroke="white" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M4 6H12L11.5 12H4.5L4 6Z" stroke="white" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Elite Star (Simplified) -->
+  <path d="M8 4L8.6 5.8H10.4L9 6.9L9.6 8.7L8 7.6L6.4 8.7L7 6.9L5.6 5.8H7.4L8 4Z" fill="white" opacity="0.9"/>
+  
+  <!-- Gradient Definition -->
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>
